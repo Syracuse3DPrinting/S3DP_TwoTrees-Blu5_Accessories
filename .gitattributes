@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# SOLIDWORKS and STL files are binary: no line-ending conversion, no text diffs
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.STL binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+*.stl binary
