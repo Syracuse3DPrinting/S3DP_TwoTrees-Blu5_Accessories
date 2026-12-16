@@ -25,3 +25,14 @@ hotend strain reliefs are versions of the same part, so one of them is enough.
 | `*.SLDPRT` | SOLIDWORKS parts, saved in SOLIDWORKS 2021 (they open in 2021 or newer) |
 | `S3DP FCM.SLDPRT` | Reference model of the S3DP FCM board. It is there for fit and is not printed |
 | `Hotend Strain Relief and FCM.SLDASM` | Assembly of the fan board version of the hotend strain relief with the S3DP FCM board |
+
+## Development
+
+After cloning, turn on the repository's git hooks:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+They check commit messages and pushes with `scripts/attribution-check.sh`, and
+the Attribution workflow runs the same check in CI.
